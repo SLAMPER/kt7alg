@@ -1,0 +1,7 @@
+C:\Users\fohtinok\source\repos\kt7ag\kt7ag\bin\Debug\kt7ag.exe.config
+C:\Users\fohtinok\source\repos\kt7ag\kt7ag\bin\Debug\kt7ag.exe
+C:\Users\fohtinok\source\repos\kt7ag\kt7ag\bin\Debug\kt7ag.pdb
+C:\Users\fohtinok\source\repos\kt7ag\kt7ag\obj\Debug\kt7ag.csproj.AssemblyReference.cache
+C:\Users\fohtinok\source\repos\kt7ag\kt7ag\obj\Debug\kt7ag.csproj.CoreCompileInputs.cache
+C:\Users\fohtinok\source\repos\kt7ag\kt7ag\obj\Debug\kt7ag.exe
+C:\Users\fohtinok\source\repos\kt7ag\kt7ag\obj\Debug\kt7ag.pdb
